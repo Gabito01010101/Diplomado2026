@@ -1,0 +1,39 @@
+.celeste {
+    /* Emmet */
+    /* bgc#66FAFF+w150+h150 */
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.morado {
+    /* Emmet */
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris {
+     /* Emmet */
+     background-color: #808080;
+     width: 150px;
+     height: 150px;
+}
+
+.flotador-izquierdo {
+    /* Emmet */
+    /* fl:l */
+    float: left;
+}
+
+.flotador-derecho {
+    /* Emmet */
+    /* fl:r */
+    float: right;
+}
+
+.romper-flotador {
+    /* Emmet */
+    /* cl:b */
+    clear: both;
+}

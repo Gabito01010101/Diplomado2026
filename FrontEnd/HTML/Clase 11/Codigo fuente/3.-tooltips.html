@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Enlace para Bootstrap sin conexion a internet -->
+    <link rel="stylesheet" href="../CSS/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Estilos/flexbox.css">
+    <title>Toolstips</title>
+</head>
+<body>
+    <!-- .container>.row.n-5>.col>button[type=button].btn.btn-danger[data-bs-toggle=tooltip data-bs-placement=left title="Tooltip Izquierda"]{Boton}+button[type=button].btn.btn-success[data-bs-toggle=tooltip data-bs-placement=top title="Tooltip Arriba"]{Boton}+button[type=button].btn.btn-warning[data-bs-toggle=tooltip data-bs-placement=right title="Tooltip Derecha"]{Boton}+button[type=button].btn.btn-info[data-bs-bs-toggle=tooltiop data-bs-placement=bottom title="Tooltip Abajo"]{Boton} -->
+
+        <div class="container">
+            <div class="row n-5">
+                <div class="col"><br><br><button type="button" class="btn btn-danger" data-bs-toggle="tooltip" data-bs-placement="left" title="Tooltip Izquierda">Boton</button><button type="button" class="btn btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip Arriba">Boton</button><button type="button" class="btn btn-warning" data-bs-toggle="tooltip" data-bs-placement="right" title="Tooltip Derecha">Boton</button><button type="button" class="btn btn-info" data-bs-bs-toggle="tooltiop" data-bs-placement="bottom" title="Tooltip Abajo">Boton</button></div>
+            </div>
+        </div>
+
+    <script src="../JS/js/bootstrap.bundle.min.js"></script>
+    <script>
+    var tooltiptriggerList =[].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltiplist = tooltiptriggerList.map(function
+    (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltiptriggerEl)})
+    
+    </script>
+</body>
+</html>

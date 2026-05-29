@@ -1,0 +1,21 @@
+.celeste {
+    /* bgc#66FAFF */
+    background-color: #66faff;
+}
+
+.gris {
+    /* bgc#808080 */
+    background-color: #808080;
+}
+
+.morado {
+    /* bgc#C000FF */
+    background-color: #c000ff;
+}
+
+.contenido {
+    /* h200+w500 */
+    height: 200px;
+    width: 500px;
+}
+

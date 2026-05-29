@@ -1,0 +1,53 @@
+.celeste {
+    /* bgc#66FAFF */
+    background-color: #66faff;
+
+    /* h200+w500 */
+    height: 120px;
+    width: 120px;
+
+
+    /* mt50+mb50+mr50+ml50 +/
+    /* m50-50-50-50 */
+    /* m50 */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 580px;
+}
+
+.relleno{
+    /* p10 */
+    padding: 10px;
+}
+
+
+.gris {
+    /* bgc#808080 */
+    background-color: #808080;
+}
+
+.morado {
+    /* bgc#C000FF */
+    background-color: #c000ff;
+}
+
+.negroborde {
+    background-color: black;
+}
+
+
+.relleno{
+    /* p10 */
+    padding: 100px;
+}
+
+.margen {
+    /* mt50+mb50+mr50+ml50 +/
+    /* m50-50-50-50 */
+    /* m50 */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 50px;
+}

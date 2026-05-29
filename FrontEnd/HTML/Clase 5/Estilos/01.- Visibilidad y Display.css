@@ -1,0 +1,49 @@
+.celeste {
+    /* Emmet */
+    /* bgc#66FAFF+w150+h150 */
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.morado {
+    /* Emmet */
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris {
+     /* Emmet */
+     background-color: #808080;
+     width: 150px;
+     height: 150px;
+}
+
+.no-visualizar {
+     /* Emmet */
+     /* d:n */
+     display: none;
+     /* Los elementos se ocultan y no se muestran el espacio reservado */
+}
+
+.visualizar-en-linea {
+     /* Emmet */
+    /* d:i */
+    display: inline-block;
+    /*Los elementos se muestran en la misma linea (respetando el flujo) y no se aceptan las propiedades width, height ni margenes verticales. */
+}
+
+.visualizar-en-bloque {
+     /* Emmet */
+     /* d:b */
+     display: block;
+     /*Los elementos se muestran en lineas independientes y se aceptan las propiedades width, height y margenes verticales. */
+}
+
+.visualizar-en-linea-bloque {
+     /* Emmet */
+     /* d:ib */
+     display: inline-block;
+    /* Los elementos se muestran en la misma linea (respetando el flujo) y se aceptan las propiedades width, height y margenes verticales */
+}

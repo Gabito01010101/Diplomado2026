@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/css/bootstrap.min.css">
+    <title>Alertas</title>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <!-- Alerta Verde (Exito / Correcto) -->
+                 <div class="alert alert-success" role="alert" >
+                    ¡El archivo se guardo correctamente de maera local!
+                 </div>
+
+                 <!-- Alerta roja (Peligro / Error) -->
+                  <div class="alert alert-danger" role="alert">
+                    <strong>Error:</strong>No hay conexion con la base de datos
+                  </div>
+
+                  <!-- Alerta Amarilla (Advertencia / Aviso) -->
+                   <div class="alert alert-warning" role="alert">
+                    Atencion: Tu sesion va a expirar en 5 minutos
+                   </div>
+
+                   <!-- Alerta Azul (Informacion general) -->
+                    <div class="alert alert-info" role="alert">
+                    Nota: Recuerda que puedes usar los atajos emmet para generar codigo
+                    </div>
+
+                    <div class="alert alert-danger m-3 p-3 alert-dismissible fade show">
+                        <h3>Alerta descartable</h3>
+                        <hr>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore impedit ducimus quasi hic soluta, optio eius non molestias officia sed.
+                        <button class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+
+                    <div class="alert alert-success" role="alert">
+                        <h4 class="alert-heading fw-bold">¡Excelente trabajo!</h4>
+                        <p>Has configurado BootStrap local de forma correcta. Ahora tus estudiamntes podran trabajar en el laboratorio sin depender de internet</p>
+                        <hr>
+                        <p class="mb-0">Si necesitas repasar las rutas relativas, revisa la guia del proyecto</p>
+                    </div>
+            </div>
+        </div>
+    </div>
+    <!-- Enlace a js con conexion a internet -->
+     <script  src="../JS/js/bootstrap.min.js"></script>
+</body>
+</html>
